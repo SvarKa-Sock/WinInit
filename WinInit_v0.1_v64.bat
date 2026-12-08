@@ -4,7 +4,7 @@ setlocal EnableDelayedExpansion
 title WinInit v0.1
 color 0B
 
-set "REPO_URL=https://githubusercontent.com"
+set "REPO_URL=https://raw.githubusercontent.com/SvarKa-Sock/WinInit/refs/heads/main/lists"
 set "CACHE_DIR=%TEMP%\WinInit_Lists"
 
 net session >nul 2>&1
