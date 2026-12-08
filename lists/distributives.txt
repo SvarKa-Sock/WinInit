@@ -1,0 +1,4 @@
+Microsoft.VCRedist.2015+.x64|Visual C++ 2015-2022 Redistributable (x64)
+Microsoft.DotNet.DesktopRuntime.10|.NET 10 Desktop Runtime (x64)
+Microsoft.DirectX|DirectX End-User Runtime [EXPERIMENTAL]
+Microsoft.VCRedist.2015+.x86|Visual C++ 2015-2022 Redistributable (x86)

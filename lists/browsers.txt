@@ -1,0 +1,3 @@
+Google.Chrome|Google Chrome
+Mozilla.Firefox|Mozilla Firefox
+Brave.Brave|Brave Browser
